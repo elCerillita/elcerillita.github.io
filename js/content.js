@@ -5,6 +5,7 @@ const pageContents = {
             <section>
                 <h1 class="ArticleTitle sketchy-underline">Overview Title</h1>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc aliquet augue et metus dignissim porttitor. Proin et leo in ligula congue eleifend. Phasellus nec dictum dui. Suspendisse nec libero sed sem lacinia tempor sed sed mi. Nam convallis ante vel orci vestibulum sodales. Etiam pretium efficitur elit, at consectetur dolor elementum et. Proin bibendum mauris sit amet placerat luctus. In hac habitasse platea dictumst. Etiam posuere porta quam, et ornare leo sollicitudin ut. Etiam sed est ac erat fringilla consectetur. Aliquam eu tincidunt lectus, quis vestibulum ante.</p>
+                <p><div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="057c0d4a-c74c-42b0-bbb4-fa4f5f5e306c" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script></p>
             </section>
     `,
 
